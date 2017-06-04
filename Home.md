@@ -12,5 +12,5 @@ Your are almost done!<br>
 In `virt-install --import --name "$HOSTNAME" --ram 256 --vcpus 1 --disk \
     "$HOSTNAME".qcow2,format=qcow2,bus=virtio --disk init_"$HOSTNAME".img,device=cdrom --network \
     bridge=virbr0,model=virtio --noautoconsole` you can adjust VM details, such as vCPU and RAM amount.<br>
-For convenience I can recommend to place launcher.sh and ip_finder.py under some directory from `$PATH`.<br>
+Place launcher.sh and ip_finder.py under some directory from `$PATH`.<br>
 For launching VM run `launcher create(for ubuntu)|create2(for centos) <name_of_vm>`, for deleting `launcher delete <name_of_vm>`.
