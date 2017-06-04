@@ -1,8 +1,9 @@
 Welcome to the homelab wiki!
 
 This script will help you to spin-up your VM just in seconds.<br>
+Requirements: working KVM and cloud-image-utils(for creating cloud-init image).<br>
 You can choose between two options: ubuntu or centos based images, which you can find at: <br>
-[ubuntu](https://cloud-images.ubuntu.com/), [centos](https://cloud.centos.org/centos/)<br>
+[ubuntu](https://cloud-images.ubuntu.com/), [centos](https://cloud.centos.org/centos/).<br>
 After download you probably need to resize your image, you can do it with: <br>
 `qemu-img resize <your_image> +10G`.<br>
 After this replace in `launcher.sh` `<your_work_dir>` with directory where VM's files should be placed,`<your_ubuntu_image>` with path to your ubuntu image and respectively `<your_centos_image>` to centos image.<br>
